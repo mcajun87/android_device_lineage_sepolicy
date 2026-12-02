@@ -1,4 +1,4 @@
-name: LineageOS_android_device_lineage_sepolicy
+name: android_device_lineage_sepolicy
 
 permissions:
   contents: write
